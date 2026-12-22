@@ -1,7 +1,7 @@
-// auto-generated on 2026-12-21T01:38:25 UTC - see refresh_datajs.py
+// auto-generated on 2026-12-22T03:35:22 UTC - see refresh_datajs.py
 "use strict";
 
-var data_updated = "2026-12-21T01:38:25";
+var data_updated = "2026-12-22T03:35:22";
 
 var mandatory_fields = ["identifier", "name", "abstract", "author", "ksp_version", "license", "version", "download"];
 
